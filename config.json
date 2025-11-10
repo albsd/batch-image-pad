@@ -1,0 +1,8 @@
+{
+    "alpha": 0.0,
+    "padding_color": "#FFFFFF",
+    "input_folder": "input_images",
+    "output_folder": "output_images",
+    "target_width": 1024,
+    "target_height": 1024
+}
